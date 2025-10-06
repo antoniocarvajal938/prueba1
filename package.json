@@ -1,0 +1,26 @@
+{
+  "name": "prueba1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/antoniocarvajal938/prueba1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/antoniocarvajal938/prueba1/issues"
+  },
+  "homepage": "https://github.com/antoniocarvajal938/prueba1#readme",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^23.2.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.6",
+    "@cucumber/cucumber": "^12.2.0",
+    "cypress": "^15.3.0"
+  }
+}
